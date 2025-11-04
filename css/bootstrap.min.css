@@ -6882,7 +6882,7 @@ fieldset:disabled .btn {
 
     .carousel-fade .active.carousel-item-end,
     .carousel-fade .active.carousel-item-start {
-        transition: none
+        transition: none;
     }
 }
 
@@ -6934,6 +6934,7 @@ fieldset:disabled .btn {
 
 .carousel-control-next-icon,
 .carousel-control-prev-icon {
+    background-image: none;
     display: inline-block;
     width: 2rem;
     height: 2rem;
@@ -6943,11 +6944,11 @@ fieldset:disabled .btn {
 }
 
 .carousel-control-prev-icon {
-    background-image: url("https://fbi.cults3d.com/uploaders/40770992/illustration-file/b0b901ec-4c7b-46a9-bbfc-38bc493c93f1/render.png")
+    background: none;
 }
 
 .carousel-control-next-icon {
-    background-image: url("https://cdn-icons-png.flaticon.com/512/86/86850.png")
+    background: none;
 }
 
 .carousel-indicators {
